@@ -1,4 +1,4 @@
-![welcome-to-growth-place-1 0 0](https://user-images.githubusercontent.com/34867277/160246480-04cddcb3-b587-4ae5-ac73-20e717776614.png)
+![tasks-growth-place-1 0 0](https://user-images.githubusercontent.com/34867277/160246615-ca7a0ab8-f74d-4d2b-be7c-bde2f54bf3ec.png)
 
 # About 
 
