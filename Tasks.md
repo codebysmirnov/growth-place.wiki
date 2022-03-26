@@ -6,11 +6,11 @@ The task is the main component of the growth place application. The task helps t
 Task is difficult entity, with different features and relations.
 
 Relationships of tasks can be very different:
-- can be assigned to a user
-- can be assigned to a team
-- may have a subtask
-- may be related to another task
-- may be related to the project
+- _can be assigned to a user;_
+- _can be assigned to a team;_
+- _may have a subtask;_
+- _may be related to another task;_
+- _may be related to the project._
 
 All this suggests the idea that need to look towards the graph database.
 A dgraph is considered as the main option. Why? Because its free, has many stars, non cloud, has sharding and can makes consistent relations.
