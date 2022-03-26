@@ -7,6 +7,8 @@ Task is difficult entity, with different features and relations.
 
 Relationships of tasks can be very different:
 - can be assigned to a user
+- can be assigned to a team
 - may have a subtask
 - may be related to another task
+- may be related to the project
 
