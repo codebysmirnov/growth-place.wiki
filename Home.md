@@ -1,5 +1,4 @@
-![growth-place-logo-1 0 0](https://user-images.githubusercontent.com/34867277/160243143-42789fef-19d0-4ab1-ad90-6c99e4678677.png)
-
+![welcome-to-growth-place-1 0 0](https://user-images.githubusercontent.com/34867277/160243355-a5a0f298-49f7-496b-9335-4e51076d5962.png)
 
 # This app i made for:
 - code experements;
