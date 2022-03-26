@@ -1,4 +1,4 @@
-![welcome-1 0 0](https://user-images.githubusercontent.com/34867277/160246700-d9b5fe64-2ca1-4104-a4d4-44291bb5bd48.png)
+![welcome-1 0 0](https://user-images.githubusercontent.com/34867277/160246828-5b0fbd20-2bb6-4ecd-bd1b-35726df4ab69.png)
 
 
 # Tasks
