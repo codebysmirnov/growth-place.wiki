@@ -8,6 +8,6 @@ Growth place work with tasks like another task manager: create, assign, move sta
 Thats it? No, its not.
 
 Classic work with tasks is boring... And we must makes this action more interesting and this is main target of Growth place.
-How we do this? You will see it...
+How we do this? You will see it on [tasks page](https://github.com/codebysmirnov/growth-place/wiki/Tasks).
 
 
