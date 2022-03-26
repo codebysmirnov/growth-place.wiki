@@ -12,3 +12,5 @@ Relationships of tasks can be very different:
 - may be related to another task
 - may be related to the project
 
+All this suggests the idea that need to look towards the graph database.
+A dgraph is considered as the main option. Why? Because its free, has many stars, non cloud, has sharding and can makes consistent relations.
